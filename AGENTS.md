@@ -72,5 +72,6 @@ This repository provides CMake toolchain support for Nintendo Switch homebrew us
 - Keep host CMake tests separate from the actual Switch cross-compilation result. Do not assume a successful configure on x86 proves the target toolchain works.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `jfmherokiller/switch-homebrew-toolchain-cmake`.
 
 Apply section 6 to each fork parent, copied implementation, vendor tree, submodule, patch series, and material dependency actually used here. Identify the real source and exact revision before recording it.
