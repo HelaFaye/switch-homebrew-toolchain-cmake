@@ -26,3 +26,10 @@ This repository provides CMake toolchain support for Nintendo Switch homebrew us
 - Preserve the documented `NX` selection semantics (`1` for libnx, `2` for libtransistor) and inspect both toolchain files and helper modules before altering compiler, sysroot, or target settings.
 - Verify each supported mode with a minimal external consumer project and the corresponding toolchain; also test NRO packaging from the produced ELF where the toolchain supports it.
 - Keep host CMake tests separate from the actual Switch cross-compilation result. Do not assume a successful configure on x86 proves the target toolchain works.
+
+## Regular upstream review
+
+- This repository contains forked or adapted upstream code. At the start of work that touches inherited code, check the parent project's current development branch, recent commits, tags/releases, changelog, and contribution guidance.
+- Review upstream currency at least monthly while the fork is active, and again before releases or major integrations. Record the date and exact upstream ref reviewed, relevant changes, and whether each was adopted, deferred, or rejected with a reason.
+- Compare before syncing. Prefer focused backports or cherry-picks; do not blindly merge upstream or discard local adaptations. Verify API/build compatibility and run the affected tests after each adopted change.
+- Send generally useful fixes to the owning upstream project when appropriate, preserving licensing and attribution. Link relevant upstream issues, pull requests, and source commits in the handoff.
